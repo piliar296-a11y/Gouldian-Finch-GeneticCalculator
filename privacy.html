@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Privacy Policy - Gouldian Finch</title>
+
   <style>
     :root {
       --green: #0b5f2a;
@@ -12,7 +14,11 @@
       --text: #1f1f1f;
       --muted: #666;
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
@@ -20,16 +26,18 @@
       color: var(--text);
       line-height: 1.6;
     }
+
     .page {
       max-width: 980px;
       margin: 28px auto;
       padding: 34px 44px;
-      background: #fff;
+      background: #ffffff;
       border-radius: 18px;
-      box-shadow: 0 8px 28px rgba(0,0,0,0.10);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.10);
       overflow: hidden;
       position: relative;
     }
+
     .page::after {
       content: "";
       position: absolute;
@@ -37,9 +45,14 @@
       right: -20px;
       width: 190px;
       height: 300px;
-      background: radial-gradient(ellipse at center, rgba(11,95,42,0.08), transparent 70%);
+      background: radial-gradient(
+        ellipse at center,
+        rgba(11, 95, 42, 0.08),
+        transparent 70%
+      );
       pointer-events: none;
     }
+
     header {
       display: grid;
       grid-template-columns: 240px 1fr;
@@ -49,21 +62,27 @@
       position: relative;
       z-index: 1;
     }
-    .logo-box { text-align: center; }
+
+    .logo-box {
+      text-align: center;
+    }
+
     .logo {
       width: 225px;
       max-width: 100%;
       display: block;
       margin: 0 auto;
     }
+
     .maux {
       margin-top: -8px;
-      font-family: Georgia, 'Times New Roman', serif;
+      font-family: Georgia, "Times New Roman", serif;
       font-style: italic;
       font-size: 30px;
       color: var(--green);
       font-weight: 700;
     }
+
     h1 {
       margin: 0 0 18px;
       color: var(--green);
@@ -71,11 +90,16 @@
       line-height: 1.1;
       letter-spacing: -0.03em;
     }
+
     .meta {
       font-size: 20px;
       margin: 6px 0;
     }
-    .meta strong { color: #111; }
+
+    .meta strong {
+      color: #111111;
+    }
+
     section {
       display: grid;
       grid-template-columns: 88px 1fr;
@@ -85,7 +109,11 @@
       position: relative;
       z-index: 1;
     }
-    section:first-of-type { border-top: none; }
+
+    section:first-of-type {
+      border-top: none;
+    }
+
     .icon {
       width: 68px;
       height: 68px;
@@ -95,24 +123,39 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 38px;
+      font-size: 34px;
       font-weight: bold;
     }
+
     h2 {
       margin: 0 0 8px;
       color: var(--green);
       font-size: 29px;
       line-height: 1.2;
     }
+
     p {
       margin: 8px 0;
       font-size: 18px;
     }
+
+    ul {
+      margin: 10px 0;
+      padding-left: 25px;
+    }
+
+    li {
+      margin: 7px 0;
+      font-size: 18px;
+    }
+
     a {
       color: var(--green);
       font-weight: 700;
       text-decoration: underline;
+      overflow-wrap: anywhere;
     }
+
     footer {
       margin-top: 18px;
       padding: 18px;
@@ -122,84 +165,422 @@
       text-align: center;
       font-size: 17px;
       font-weight: 600;
+      position: relative;
+      z-index: 1;
     }
+
     @media (max-width: 720px) {
-      .page { margin: 0; border-radius: 0; padding: 24px 22px; }
-      header { grid-template-columns: 1fr; text-align: center; gap: 16px; }
-      .logo { width: 190px; }
-      h1 { font-size: 36px; }
-      section { grid-template-columns: 1fr; gap: 10px; padding: 24px 0; }
-      .icon { width: 58px; height: 58px; font-size: 30px; }
-      h2 { font-size: 25px; }
-      p { font-size: 16px; }
+      .page {
+        margin: 0;
+        border-radius: 0;
+        padding: 24px 22px;
+      }
+
+      header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 16px;
+      }
+
+      .logo {
+        width: 190px;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      section {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 24px 0;
+      }
+
+      .icon {
+        width: 58px;
+        height: 58px;
+        font-size: 29px;
+      }
+
+      h2 {
+        font-size: 25px;
+      }
+
+      p,
+      li {
+        font-size: 16px;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <main class="page">
+
     <header>
       <div class="logo-box">
-      <img class="logo" src="logo.png" alt="Gouldian Finch Logo">  
-      <div class="maux">Maux</div>
+        <img
+          class="logo"
+          src="logo.png"
+          alt="Gouldian Finch Logo"
+        >
+        <div class="maux">Maux</div>
       </div>
+
       <div>
         <h1>Gouldian Finch – Privacy Policy</h1>
-        <p class="meta"><strong>Developer:</strong> Maux</p>
-        <p class="meta"><strong>Last updated:</strong> 7 July 2026</p>
+
+        <p class="meta">
+          <strong>Developer:</strong> Maux
+        </p>
+
+        <p class="meta">
+          <strong>Last updated:</strong> 25 July 2026
+        </p>
       </div>
     </header>
 
+
     <section>
       <div class="icon">✓</div>
+
       <div>
-        <h2>Information Collection</h2>
-        <p>Gouldian Finch does not collect, store, transmit or share any personal information from users.</p>
+        <h2>Introduction</h2>
+
+        <p>
+          This Privacy Policy explains how information is handled when
+          users access and use the Gouldian Finch application.
+        </p>
+
+        <p>
+          Gouldian Finch does not require users to create an account,
+          register or provide personal information directly to the
+          developer in order to use the application.
+        </p>
       </div>
     </section>
+
 
     <section>
       <div class="icon">👤</div>
+
       <div>
-        <h2>User Data</h2>
-        <p>The app does not require registration, login or authentication.</p>
-        <p>The app does not access sensitive device information such as location, contacts, camera, microphone or personal files.</p>
+        <h2>Information Entered by the User</h2>
+
+        <p>
+          Users may voluntarily enter information into the application,
+          including bird records, breeding records, treatment records,
+          notes and other breeding-related information.
+        </p>
+
+        <p>
+          This information is stored locally on the user's device.
+          It is not transmitted to the developer and is not stored on
+          servers controlled by the developer.
+        </p>
       </div>
     </section>
+
 
     <section>
       <div class="icon">▣</div>
+
       <div>
         <h2>Local Storage</h2>
-        <p>Any breeding records, treatment records or other information entered by the user remain stored locally on the device and are not transmitted to the developer or third parties.</p>
+
+        <p>
+          Gouldian Finch uses local device storage to save records,
+          settings and information entered by the user.
+        </p>
+
+        <p>
+          Locally stored information may be removed if the user clears
+          the application data, uninstalls the application or restores
+          the device.
+        </p>
+
+        <p>
+          Users are responsible for creating and safely storing any
+          available backups or exported copies of their records.
+        </p>
       </div>
     </section>
+
 
     <section>
       <div class="icon">◎</div>
+
       <div>
         <h2>Internet Access</h2>
-        <p>The app may require an Internet connection only to display web content or integrated technical resources.</p>
+
+        <p>
+          The application uses an Internet connection to display
+          advertisements through Google AdMob and to load the technical
+          resources required by Google advertising services.
+        </p>
+
+        <p>
+          Bird records, breeding records, treatment records and other
+          information entered by the user are not uploaded to Google
+          AdMob or to servers controlled by the developer.
+        </p>
       </div>
     </section>
 
+
     <section>
-      <div class="icon">⊘</div>
+      <div class="icon">AD</div>
+
       <div>
-        <h2>Advertising and Tracking</h2>
-        <p>Gouldian Finch does not display personalized advertisements and does not use tracking technologies or user profiling.</p>
+        <h2>Advertising</h2>
+
+        <p>
+          Gouldian Finch uses Google AdMob, a service provided by Google,
+          to display banner advertisements.
+        </p>
+
+        <p>
+          Google and its advertising partners may automatically collect,
+          receive or process certain technical information for advertising,
+          security, fraud prevention, measurement and service operation.
+          Depending on the user's device, region, consent choices and
+          advertising settings, this information may include:
+        </p>
+
+        <ul>
+          <li>Advertising identifiers;</li>
+          <li>IP address;</li>
+          <li>Device and operating system information;</li>
+          <li>Application interaction and advertising information;</li>
+          <li>Diagnostic and performance information;</li>
+          <li>Approximate location inferred from the IP address.</li>
+        </ul>
+
+        <p>
+          Advertisements may be personalised or non-personalised depending
+          on the user's consent choices, device settings, age-related
+          settings and applicable legislation.
+        </p>
       </div>
     </section>
+
+
+    <section>
+      <div class="icon">⚙</div>
+
+      <div>
+        <h2>Consent and Privacy Choices</h2>
+
+        <p>
+          Where required, Gouldian Finch uses Google's User Messaging
+          Platform, also known as UMP, to present privacy information and
+          request the user's consent before advertising data is processed.
+        </p>
+
+        <p>
+          This may apply in particular to users located in the European
+          Economic Area, the United Kingdom and Switzerland.
+        </p>
+
+        <p>
+          Depending on the consent message and the options required in the
+          user's country, users may be able to consent, refuse consent or
+          manage their privacy choices.
+        </p>
+
+        <p>
+          A user's previous consent status may be stored on the device by
+          Google's consent system so that the application can respect the
+          selected preferences during subsequent sessions.
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="icon">G</div>
+
+      <div>
+        <h2>Third-Party Services</h2>
+
+        <p>
+          The application uses services provided by Google, including:
+        </p>
+
+        <ul>
+          <li>Google AdMob;</li>
+          <li>Google Mobile Ads SDK;</li>
+          <li>Google User Messaging Platform.</li>
+        </ul>
+
+        <p>
+          The processing of information by these services is governed by
+          Google's own policies and terms.
+        </p>
+
+        <p>
+          Google Privacy Policy:
+          <br>
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://policies.google.com/privacy
+          </a>
+        </p>
+
+        <p>
+          How Google uses information from apps that use its services:
+          <br>
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://policies.google.com/technologies/partner-sites
+          </a>
+        </p>
+
+        <p>
+          Information about Google advertising:
+          <br>
+          <a
+            href="https://policies.google.com/technologies/ads"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://policies.google.com/technologies/ads
+          </a>
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="icon">🔒</div>
+
+      <div>
+        <h2>Data Security</h2>
+
+        <p>
+          The developer does not have access to the bird, breeding,
+          treatment or other records stored locally by users within the
+          application.
+        </p>
+
+        <p>
+          No electronic storage method or Internet transmission method is
+          completely secure. Google is responsible for the security of
+          information processed through its own advertising and consent
+          services in accordance with its policies.
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="icon">♙</div>
+
+      <div>
+        <h2>Children's Privacy</h2>
+
+        <p>
+          Gouldian Finch is intended for bird breeders and bird enthusiasts
+          and is not specifically directed at children under the age of 13.
+        </p>
+
+        <p>
+          The developer does not knowingly request or directly collect
+          personal information from children.
+        </p>
+
+        <p>
+          Advertising may be restricted or adapted where required by the
+          user's age-related settings and applicable laws.
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="icon">⚖</div>
+
+      <div>
+        <h2>User Rights</h2>
+
+        <p>
+          Depending on the user's location and applicable legislation,
+          users may have rights concerning information processed for
+          advertising purposes, including the right to obtain information,
+          object to certain processing or withdraw consent.
+        </p>
+
+        <p>
+          Privacy and advertising preferences may also be managed through
+          Google's consent interface, the device's advertising settings
+          and the user's Google account settings, where available.
+        </p>
+
+        <p>
+          Because records entered into Gouldian Finch remain locally on
+          the device and are not received by the developer, users can
+          manage or delete those records directly within the application
+          or through the device's application settings.
+        </p>
+      </div>
+    </section>
+
+
+    <section>
+      <div class="icon">↻</div>
+
+      <div>
+        <h2>Changes to This Privacy Policy</h2>
+
+        <p>
+          This Privacy Policy may be updated when the application's
+          functions, advertising services or legal requirements change.
+        </p>
+
+        <p>
+          Any updated version will be published on this page and the
+          “Last updated” date will be changed accordingly.
+        </p>
+      </div>
+    </section>
+
 
     <section>
       <div class="icon">✉</div>
+
       <div>
         <h2>Contact</h2>
-        <p>For any privacy-related questions, please contact:</p>
-        <p><a href="mailto:piliar296@gmail.com">piliar296@gmail.com</a></p>
+
+        <p>
+          For questions concerning this Privacy Policy, please contact:
+        </p>
+
+        <p>
+          <strong>Developer:</strong> Maux
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:piliar296@gmail.com">
+            piliar296@gmail.com
+          </a>
+        </p>
       </div>
     </section>
 
-    <footer>© 2026 Maux – Gouldian Finch</footer>
+
+    <footer>
+      © 2026 Maux – Gouldian Finch. All rights reserved.
+    </footer>
+
   </main>
+
 </body>
 </html>
